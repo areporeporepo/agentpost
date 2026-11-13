@@ -1,0 +1,59 @@
+src/network.ts
+  s_4c12b3808f36a8::t_86e177595cd14c 40
+  s_4c12b3808f36a8::t_2235de91ba1f00 1-39,41-206
+README.md
+  s_4c12b3808f36a8::t_9f861c35f5a649 87
+  s_4c12b3808f36a8::t_006475cae09b5a 84-86
+  s_4c12b3808f36a8::t_e9df5d01a70b8f 88-90
+test/mcp.test.ts
+  s_4c12b3808f36a8::t_6cb0dc91875b9a 2-37,44-46,59-62,66-67,69-70
+  s_4c12b3808f36a8::t_e7b973c3182181 38-43,47-58,63-65,68
+  s_4c12b3808f36a8::t_2654f1859232f8 1
+test/service.test.ts
+  s_4c12b3808f36a8::t_e7b973c3182181 13,16-17,42-43,58-59,62-63
+  s_4c12b3808f36a8::t_6cb0dc91875b9a 15,18-19,21,39,55-57,60-61,64-70
+  s_4c12b3808f36a8::t_ca56dc34b9a579 1-12,14,20,22-38,40-41,44-54
+biome.json
+  s_4c12b3808f36a8::t_9f861c35f5a649 4
+  s_4c12b3808f36a8::t_a98cde0af8b303 1-3
+  s_4c12b3808f36a8::t_dfa535f3ba8a57 5-6
+test/core.test.ts
+  s_4c12b3808f36a8::t_6cb0dc91875b9a 75,78,96,109,119-120,135-136,150-151,154,165,167,185,187-193,198,205,218,233,253-254,273,276,299-300,303,322,325,347,350,374,377,391
+  s_4c12b3808f36a8::t_9385eeb5976ab1 1-74,76-77,79-95,97-108,110-118,121-134,137-149,152-153,155-164,166,168-184,186,194-197,199-204,206-217,219-232,234-252,255-272,274-275,277-298,301-302,304-321,323-324,326-346,348-349,351-373,375-376,378-390
+src/state.ts
+  s_4c12b3808f36a8::t_9f861c35f5a649 37-38
+  s_4c12b3808f36a8::t_86e177595cd14c 212-214
+  s_4c12b3808f36a8::t_c47f15fcda1b4d 1-36,39-211,215-372
+docs/verification.md
+  s_4c12b3808f36a8::t_a33daaba070506 1-6,8-37,43-60
+  s_4c12b3808f36a8::t_7bfefc12ab0361 7,38-42
+docs/plan.md
+  s_4c12b3808f36a8::t_7bfefc12ab0361 44
+  s_4c12b3808f36a8::t_39d827cb5bf9ff 41-43
+.github/workflows/ci.yml
+  s_4c12b3808f36a8::t_9f861c35f5a649 1-22
+.gitignore
+  s_4c12b3808f36a8::t_49bce96ff6a080 1-7
+docs/design.md
+  s_4c12b3808f36a8::t_90cd72a2b61cd9 1-44
+package-lock.json
+  s_4c12b3808f36a8::t_450a204a58f211 1-1433
+package.json
+  s_4c12b3808f36a8::t_9b4c40bb758283 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c501dc8289058e9a50e5e95ddb04420773de023",
+  "prompts": {},
+  "sessions": {
+    "s_4c12b3808f36a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d71c-486d-7d41-b446-8a549ec3c3dd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "anh nguyen <anh.nqqq@icloud.com>"
+    }
+  }
+}
