@@ -1,0 +1,23 @@
+docs/design.md
+  s_4c12b3808f36a8::t_b7406a457e3d53 11,44
+docs/verification.md
+  s_4c12b3808f36a8::t_b7406a457e3d53 44-47,61-66
+docs/plan.md
+  s_4c12b3808f36a8::t_b7406a457e3d53 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b0ff888e5ecc96278ad32094f3ee928c8de354f0",
+  "prompts": {},
+  "sessions": {
+    "s_4c12b3808f36a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d71c-486d-7d41-b446-8a549ec3c3dd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "anh nguyen <anh.nqqq@icloud.com>"
+    }
+  }
+}
