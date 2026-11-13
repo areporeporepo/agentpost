@@ -8,7 +8,7 @@ People install a small CLI, exchange public addresses, and send internet direct 
 
 ## Approach
 
-Use TypeScript, Node.js >=22, the current MCP SDK, and nostr-tools. Nostr NIP-17/NIP-59 supplies encrypted messages and public relays, avoiding a new hosted service. Existing termchat live-room code is a different prototype and remains in its own repository.
+Use TypeScript, Node.js >=22, the current MCP SDK, and nostr-tools. Nostr NIP-17/NIP-59 supplies encrypted messages and public relays, avoiding a new hosted service.
 
 Alternatives considered: extending the Go live-room prototype requires identity and offline-storage redesign; operating HTTPS mailboxes on Workers/D1 offers more control but requires hosting administration and exposes plaintext to the server without additional cryptography. Nostr is the implementation choice for this small install-and-message release. Public relay availability and retention are not guaranteed.
 
@@ -41,4 +41,4 @@ Tests use a real local WebSocket relay and separate user directories, including 
 
 ## Consultation
 
-Astra recommended the Nostr approach after inspecting current specifications and library sources. Its requirements include recipient-advertised inbox relays, authenticated queries, one shared rumor for sender/receiver copies, explicit relay acceptance and a live internet test. Claude consultation is pending; recommendations will be recorded once returned.
+Astra recommended the Nostr approach after inspecting current specifications and library sources. Its requirements include recipient-advertised inbox relays, authenticated queries, one shared rumor for sender/receiver copies, explicit relay acceptance and a live internet test. Claude subsequently assessed the architecture description and supported the small-release approach, prioritizing identity backup/recovery as future work. Claude's assessment was architecture advice, not source-code inspection. The first release documents private state-directory backup and does not add an unrequested key-management system.

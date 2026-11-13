@@ -41,8 +41,10 @@ expansion and address-shaped contact aliases. Both were reproduced and fixed
 with regression tests. The reviewer could not bind loopback sockets in its
 sandbox; the complete suite was run separately with that permission and passed.
 
-Claude's initial consultation was blocked by the account's usage limit. No
-Claude endorsement is claimed. A retry is planned after the reported reset.
+Claude subsequently provided a scoped architecture consultation based on the
+design and verification summary. It considered the approach sensible for a
+small first release and prioritized identity backup/recovery next. It explicitly
+did not inspect source code; this is not a third code audit.
 
 ## Reproduce
 
@@ -56,5 +58,9 @@ node scripts/check-package.mjs
 node scripts/smoke-internet.mjs
 ```
 
-The CI workflow also runs on Linux/macOS with Node 22/24. Its status should be
-checked on GitHub; configuring a matrix alone does not prove those runs passed.
+All four Linux/macOS and Node 22/24 CI jobs passed for implementation commit
+`8c501dc8289058e9a50e5e95ddb04420773de023` in
+[GitHub Actions run 43526949448](https://github.com/areporeporepo/agentpost/actions/runs/43526949448).
+The release tarball installed successfully with lifecycle scripts disabled.
+Claude Code reported the installed MCP server connected, and Codex's MCP
+configuration reported it enabled.
